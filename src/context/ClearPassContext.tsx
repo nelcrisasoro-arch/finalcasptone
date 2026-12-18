@@ -250,7 +250,7 @@ export const ClearPassProvider: React.FC<{ children: React.ReactNode }> = ({ chi
   const [currentUser, setCurrentUser] = useState<User | null>(null);
   const [currentRole, setCurrentRole] = useState<UserRole>('Student');
   const [portalView, setPortalView] = useState<PortalView>('admin');
-  const [deviceMode, setDeviceMode] = useState<DeviceMode>('mobile');
+  const [deviceMode, setDeviceMode] = useState<DeviceMode>('responsive');
   const [isPhoneLocked, setIsPhoneLocked] = useState(false);
   const [headsUpNotification, setHeadsUpNotification] = useState<NotificationItem | null>(null);
   const [pushPermissionGranted, setPushPermissionGranted] = useState(() =>

@@ -54,7 +54,7 @@ export const MobileShell: React.FC<MobileShellProps> = ({ children }) => {
 
   if (deviceMode !== 'mobile') {
     return (
-      <div className="w-full max-w-md mx-auto min-h-[calc(100vh-52px)] bg-slate-50 flex flex-col border-x border-slate-200 relative">
+      <div className="w-full max-w-md mx-auto min-h-screen bg-slate-50 flex flex-col border-x border-slate-200 relative">
         {headsUpNotification && (
           <div className="absolute top-3 left-3 right-3 z-50 bg-slate-900 text-white p-3.5 rounded-xl border border-slate-700 flex items-start gap-3">
             <div className="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center shrink-0">
@@ -88,7 +88,7 @@ export const MobileShell: React.FC<MobileShellProps> = ({ children }) => {
   }
 
   return (
-    <div className="py-5 px-4 flex flex-col items-center justify-center min-h-[calc(100vh-52px)] bg-slate-100">
+    <div className="py-5 px-4 flex flex-col items-center justify-center min-h-screen bg-slate-100">
       <div className="relative">
         <div className="absolute -left-[15px] top-28 w-[4px] h-12 bg-slate-800 rounded-l-md border-l border-slate-700" />
         <div className="absolute -left-[15px] top-44 w-[4px] h-12 bg-slate-800 rounded-l-md border-l border-slate-700" />

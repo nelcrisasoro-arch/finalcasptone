@@ -743,7 +743,7 @@ export const AdminPortal: React.FC<{ onBackToPortal?: () => void }> = ({ onBackT
   // ==========================================
   if (!isAdminLoggedIn) {
     return (
-      <div className="min-h-[calc(100vh-52px)] w-full flex items-center justify-center bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 p-6">
+      <div className="min-h-screen w-full flex items-center justify-center bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 p-6">
         <div className="bg-white rounded-2xl shadow-2xl max-w-md w-full p-8 border border-slate-200">
           <div className="text-center mb-6">
             <SchoolLogo size="lg" className="justify-center mb-3" />
@@ -831,7 +831,7 @@ export const AdminPortal: React.FC<{ onBackToPortal?: () => void }> = ({ onBackT
   ];
 
   return (
-    <div className="flex h-[calc(100vh-52px)] w-full bg-slate-100 font-sans text-slate-800 overflow-hidden">
+    <div className="flex h-screen w-full bg-slate-100 font-sans text-slate-800 overflow-hidden">
       {/* Left Sidebar */}
       <aside className="w-60 bg-slate-900 text-slate-300 flex flex-col justify-between shrink-0 border-r border-slate-800">
         <div>

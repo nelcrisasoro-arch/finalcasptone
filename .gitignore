@@ -6,3 +6,5 @@ coverage/
 *.log
 .env*
 !.env.example
+.clearpass-data.json
+.clearpass-credentials.json

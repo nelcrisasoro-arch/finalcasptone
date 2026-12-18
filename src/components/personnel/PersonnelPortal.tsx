@@ -276,7 +276,7 @@ export const PersonnelPortal: React.FC = () => {
     };
 
     return (
-      <div className="min-h-[calc(100vh-52px)] bg-slate-100 flex items-center justify-center p-6">
+      <div className="min-h-screen bg-slate-100 flex items-center justify-center p-6">
         <div className="bg-white border border-slate-200 rounded-2xl max-w-md w-full p-8 shadow-sm">
           <div className="text-center mb-6">
             <SchoolLogo size="lg" className="justify-center mb-3" />
@@ -486,7 +486,7 @@ export const PersonnelPortal: React.FC = () => {
     });
 
   return (
-    <div className="flex h-[calc(100vh-52px)] w-full bg-slate-100 text-slate-900 overflow-hidden">
+    <div className="flex h-screen w-full bg-slate-100 text-slate-900 overflow-hidden">
       {/* Left Sidebar (SRS Figs 24-28) */}
       <aside className="w-60 bg-slate-900 text-slate-300 flex flex-col justify-between shrink-0">
         <div>
